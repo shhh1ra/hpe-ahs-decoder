@@ -1,0 +1,31 @@
+# Private AHS inputs and generated reports
+*.[aA][hH][sS]
+*.[zZ][bB][bB]
+*.decoded*/
+*.pkg
+*.bin
+*.dat
+*.DAT
+*.csv
+*.json
+*.xml
+*.html
+*.log
+*.zip
+*.gz
+*.pyz
+out*/
+result*/
+checkpoint/
+baseline/
+sections/
+memory_blocks/
+
+# Local environment
+.env
+.env.*
+__pycache__/
+*.py[cod]
+.venv/
+.vscode/
+.idea/
