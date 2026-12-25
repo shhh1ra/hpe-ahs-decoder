@@ -64,4 +64,4 @@ Specialized tables cover SMBIOS, PCI/PCIe, UEFI boot options, memory training, S
 
 Run `python -m unittest -v` to test the parser without a server export. For bug reports, include the iLO generation, firmware version, record key, expected behavior and a synthetic example when possible.
 
-This project builds on Sol's early AHS decoding work.
+Sol first showed that decoding HPE AHS data was theoretically possible. The format was then reverse-engineered from scratch by Astra; this repository contains the resulting decoder, format notes and tests.
