@@ -55,10 +55,10 @@ Specialized tables cover SMBIOS, PCI/PCIe, UEFI boot options, memory training, S
 
 ## Roadmap
 
-- [ ] **Human-readable decoding mode** with a chronological event log, plain-language descriptions, units and links to the original records.
 - [ ] Stream large AHS files with bounded memory usage.
 - [ ] Add time, subsystem and field filters for smaller AI inputs.
 - [ ] Validate additional iLO versions and ProLiant generations.
+- [ ] **Human-readable decoding mode** with a chronological event log, plain-language descriptions, units and links to the original records.
 
 ## Development
 
